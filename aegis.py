@@ -3,7 +3,7 @@ import subprocess
 import threading
 from datetime import datetime
 
-# Cores para o terminal (Estilo Kali/Mint)
+# Defining Collors /Cores para o terminal 
 RED = '\033[91m'
 YELLOW = '\033[93m'
 GREEN = '\033[92m'
@@ -11,7 +11,7 @@ CYAN = '\033[96m'
 BOLD = '\033[1m'
 RESET = '\033[0m'
 
-# Dicionário Expandido de Vulnerabilidades Famosas
+# Dictinary of famous vulnerabilities / Dicionário Expandido de Vulnerabilidades Famosas
 FAMOUS_VULNS = {
     "CVE-2017-0144": "EternalBlue (RCE Crítico em SMB)",
     "CVE-2019-0708": "BlueKeep (RCE Crítico em RDP)",
@@ -74,11 +74,11 @@ def run_ultimate_scan(prefix):
                     
                     print(f"Porta: {BOLD}{port}/tcp{RESET} | Banner: {banner}")
 
-                    # Se houver vulnerabilidades identificadas
+                    # if we identify any vulnerabilities Se houver vulnerabilidades identificadas
                     if 'script' in service:
                         scripts = service['script']
                         
-                        # Check específico para o Windows/EternalBlue
+                        # specifical check for EternalBlues Check específico para o Windows/EternalBlue
                         if 'smb-vuln-ms17-010' in scripts:
                             print(f"\n{RED}{BOLD}🔥 VULNERABILIDADES IDENTIFICADAS:{RESET}")
                             print(f"  • {RED}MS17-010 (VULNERÁVEL) -> EternalBlue (RCE Crítico em SMB){RESET}")
