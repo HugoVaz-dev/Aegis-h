@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="aegis-banner.png" alt="Aegis Shield Recon Banner" width="600">
+</p>
 
 
 
